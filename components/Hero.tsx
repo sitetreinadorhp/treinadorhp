@@ -14,7 +14,7 @@ export default function Hero() {
             {/* Background Image with Overlay */}
             <div className="absolute inset-0 z-0 w-full h-full">
                 <Image
-                    src="/images/bg.webp"
+                    src="/images/bg-palco.webp"
                     alt="Fundo com equipamento de musculação em ambiente de ginásio"
                     fill
                     priority
