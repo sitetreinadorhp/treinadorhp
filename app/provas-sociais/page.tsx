@@ -12,7 +12,7 @@ export const metadata: Metadata = {
         description:
             "Veja as transformações reais de nossos clientes com treinamento personalizado",
         type: "website",
-        url: "https://treinadorhp.com/provas-sociais",
+        url: "https://www.treinadorhp.com.br/provas-sociais",
         siteName: "Treinador HP",
         images: [
             {
@@ -27,13 +27,14 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Cases de Sucesso | Treinador HP",
         description: "Transformações reais de nossos clientes",
+        images: ["/images/case1.webp"],
     },
     robots: {
         index: true,
         follow: true,
     },
     alternates: {
-        canonical: "https://treinadorhp.com/provas-sociais",
+        canonical: "https://www.treinadorhp.com.br/provas-sociais",
     },
 };
 

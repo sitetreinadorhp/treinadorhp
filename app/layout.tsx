@@ -13,7 +13,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL("https://treinadorhp.com"),
+    metadataBase: new URL("https://www.treinadorhp.com.br"),
     title: "Treinador HP | Consultoria Esportiva de Fisioterapia e Musculação",
     description:
         "Fisioterapia, Musculação e Bodybuilding Coaching personalizado. Transforme seu corpo com ciência, técnica e acompanhamento profissional. Consultoria esportiva especializada.",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     authors: [
         {
             name: "Treinador HP",
-            url: "https://treinadorhp.com",
+            url: "https://www.treinadorhp.com.br",
         },
     ],
     creator: "Treinador HP",
@@ -40,18 +40,18 @@ export const metadata: Metadata = {
     openGraph: {
         type: "website",
         locale: "pt_BR",
-        url: "https://treinadorhp.com",
+        url: "https://www.treinadorhp.com.br",
         siteName: "Treinador HP",
         title: "Treinador HP | Consultoria Esportiva de Fisioterapia e Musculação",
         description:
             "Fisioterapia, Musculação e Bodybuilding Coaching personalizado. Transforme seu corpo com ciência, técnica e acompanhamento profissional.",
         images: [
             {
-                url: "/images/logo-svg.svg",
+                url: "/images/og-image.jpg",
                 width: 1200,
                 height: 630,
-                alt: "Treinador HP - Consultoria Esportiva",
-                type: "image/svg+xml",
+                alt: "Treinador HP - Musculação e Treinamento Personalizado",
+                type: "image/jpeg",
             },
         ],
     },
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
         title: "Treinador HP | Consultoria Esportiva",
         description:
             "Fisioterapia, Musculação e Bodybuilding Coaching personalizado",
-        images: ["/images/logo-svg.svg"],
+        images: ["/images/og-image.jpg"],
     },
     robots: {
         index: true,
@@ -75,9 +75,9 @@ export const metadata: Metadata = {
         },
     },
     alternates: {
-        canonical: "https://treinadorhp.com",
+        canonical: "https://www.treinadorhp.com.br",
         languages: {
-            "pt-BR": "https://treinadorhp.com",
+            "pt-BR": "https://www.treinadorhp.com.br",
         },
     },
 };
@@ -103,7 +103,7 @@ export default function RootLayout({
                 <link
                     rel="alternate"
                     hrefLang="pt-BR"
-                    href="https://treinadorhp.com"
+                    href="https://www.treinadorhp.com.br"
                 />
                 {/* JSON-LD Structured Data */}
                 <script
@@ -115,22 +115,20 @@ export default function RootLayout({
                             name: "Treinador HP",
                             description:
                                 "Consultoria de Fisioterapia, Musculação e Bodybuilding",
-                            url: "https://treinadorhp.com",
+                            url: "https://www.treinadorhp.com.br",
                             telephone: "+55 19 98601-7806",
                             email: "personalpedroh@hotmail.com",
+                            image: "https://www.treinadorhp.com.br/images/og-image.jpg",
                             address: {
                                 "@type": "PostalAddress",
-                                streetAddress: "Sua rua aqui",
                                 addressLocality: "Mogi Guaçu",
                                 addressRegion: "SP",
-                                postalCode: "Seu CEP",
                                 addressCountry: "BR",
                             },
-                            areaServed: "BR",
+                            areaServed: ["BR", "PT"],
                             priceRange: "$$$",
                             sameAs: [
                                 "https://www.instagram.com/treinador.hp/",
-                                "https://www.facebook.com/seu-perfil",
                             ],
                             knowsAbout: [
                                 "Fisioterapia",
