@@ -87,7 +87,7 @@ export default function Testimonials() {
                         href="/provas-sociais"
                         className="inline-flex h-14 items-center justify-center rounded-xl bg-orange-500 px-10 text-base font-bold text-white shadow-lg transition-all hover:bg-orange-600 hover:scale-105 active:scale-95"
                     >
-                        Ver Todos os Resultados
+                        Ver Mais Resultados
                     </Link>
                 </motion.div>
             </div>
