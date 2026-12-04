@@ -157,6 +157,10 @@ export default function SocialProofPageClient() {
                             </motion.div>
                         ))}
                     </div>
+                    <p className="mt-12 text-center text-zinc-400 text-lg max-w-2xl mx-auto">
+                        Esses são só alguns dos resultados. Muitos outros alunos
+                        já passaram por essa transformação.
+                    </p>
                 </div>
             </section>
 
