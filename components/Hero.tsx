@@ -134,7 +134,7 @@ export default function Hero() {
                         />
                         <div className="relative h-full w-full overflow-hidden rounded-2xl border border-zinc-800/50 bg-zinc-900/50 backdrop-blur-sm">
                             <Image
-                                src="/images/pic1.webp"
+                                src="/images/treinador-hp.webp"
                                 alt="Foto do treinador profissional especializado em fisioterapia, musculação e bodybuilding"
                                 fill
                                 sizes="(max-width: 768px) 100vw, 50vw"
