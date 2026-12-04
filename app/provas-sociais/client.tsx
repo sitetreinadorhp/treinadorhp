@@ -82,7 +82,7 @@ export default function SocialProofPageClient() {
             >
                 <div className="absolute inset-0 z-0 opacity-20 w-full h-full">
                     <Image
-                        src="/images/bg.webp"
+                        src="/images/bg-palco.webp"
                         alt="Fundo com equipamento de ginásio"
                         fill
                         priority
