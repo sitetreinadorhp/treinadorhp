@@ -14,12 +14,12 @@ export default function Hero() {
             {/* Background Image with Overlay */}
             <div className="absolute inset-0 z-0 w-full h-full">
                 <Image
-                    src="/images/bg-palco.webp"
+                    src="/images/bg-palco-claro.webp"
                     alt="Fundo com equipamento de musculação em ambiente de ginásio"
                     fill
                     priority
                     sizes="100vw"
-                    className="object-cover opacity-20"
+                    className="object-cover opacity-40"
                     referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-zinc-950/50 via-zinc-950/80 to-zinc-950" />
